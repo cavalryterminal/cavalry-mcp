@@ -1,5 +1,7 @@
 # Cavalry MCP server: SEC filings research for AI assistants
 
+[![Cavalry MCP connector](https://glama.ai/mcp/connectors/com.cavalryterminal/sec-filings/badges/score.svg)](https://glama.ai/mcp/connectors/com.cavalryterminal/sec-filings)
+
 Cavalry is a research service built on US SEC filings. This page describes its remote MCP server, which lets an AI assistant (Claude, ChatGPT and other MCP clients) read Cavalry's structured SEC data and answer with links to the original filings.
 
 - **Server URL:** `https://cavalryterminal.com/mcp`
