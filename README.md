@@ -10,6 +10,8 @@ Cavalry is a research service built on US SEC filings. This page describes its r
 
 There is nothing to install or host. The server runs at the address above. This repository holds documentation only.
 
+Listed in the official MCP Registry as [`com.cavalryterminal/sec-filings`](https://registry.modelcontextprotocol.io/v0.1/servers/com.cavalryterminal%2Fsec-filings/versions/latest). The registry entry is [`server.json`](server.json).
+
 ## What the data covers
 
 Everything comes from documents filed with the SEC, stored by Cavalry and returned with the SEC source link.
