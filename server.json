@@ -3,10 +3,10 @@
   "name": "com.cavalryterminal/sec-filings",
   "title": "Cavalry: SEC filings research",
   "description": "US SEC filings research: insider trades, Form 144, 13D/13G, 13F holdings, 8-K and financings.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://cavalryterminal.com",
   "repository": {
-    "url": "https://github.com/Cipherweave/cavalry-mcp",
+    "url": "https://github.com/cavalryterminal/cavalry-mcp",
     "source": "github"
   },
   "icons": [
