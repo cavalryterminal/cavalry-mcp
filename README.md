@@ -133,3 +133,5 @@ These sample tables are public and need no account.
 ## Support
 
 [Support](https://cavalryterminal.com/support) · [Privacy](https://cavalryterminal.com/privacy) · [Terms](https://cavalryterminal.com/terms)
+
+[![Cavalry MCP connector](https://glama.ai/mcp/connectors/com.cavalryterminal/sec-filings/badges/score.svg)](https://glama.ai/mcp/connectors/com.cavalryterminal/sec-filings)
