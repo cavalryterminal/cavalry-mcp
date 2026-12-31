@@ -1,4 +1,6 @@
 # Cavalry MCP server: SEC filings research for AI assistants
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cavalryterminal-cavalry-mcp-70f9f0dc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cavalryterminal-cavalry-mcp-70f9f0dc)
+
 
 <a href="https://cavalryterminal.com/"><img src="https://cavalryterminal.com/static/cavalry-logo-red-dark-big-1024.png" alt="Cavalry" width="96"></a>
 
